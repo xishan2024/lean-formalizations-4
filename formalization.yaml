@@ -36,10 +36,12 @@ sources:
   relationship: formalizes
   note: Theorem 1.
 status:
-  scope: Theorems 1 and 2 on absolute separability from spectrum, with the explicit characteristic
-    polynomial, Schur moments, robustness bounds and finite stopping degree. Comparator targets Theorem
-    1, including the explicit deficit and the necessary and sufficient equality criterion. The proof
-    includes the positive planar measure formula, the strip mean, the circular average, the finite
+  scope: >-
+    Theorems 1 and 2 on absolute separability from spectrum, with the explicit characteristic
+    polynomial, Schur moments, robustness bounds and finite stopping degree.
+    For #27.B, the Comparator targets Theorem 1.
+    Its target includes the explicit deficit and the necessary and sufficient equality criterion.
+    The proof includes the positive planar measure formula, the strip mean, the circular average, the finite
     and large-dimension estimates and the common-unitary construction.
   sorry_count: 0
   sorry_in_definitions: 0
@@ -52,7 +54,7 @@ automation:
   - method: agent
     models: []
     framework: ChatGPT
-    tool_setup: Lean and Mathlib with AI-assisted proof development and checking.
+    tool_setup: The formalization used Lean and Mathlib. AI’s role was to help translate the source material into Lean. The maintainer personally checked the resulting code.
     cost:
       wall_time: not tracked
       spend_usd: not tracked
